@@ -1,0 +1,1 @@
+Welcome to the oi-live wiki! You can find some notes and thoughts here, that may become useful a few years later.
